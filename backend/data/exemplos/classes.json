@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "grupo": "EPI",
+    "subgrupo": "Vestimenta de sinalização",
+    "nome": "Colete refletivo de sinalização",
+    "prefixo": "COLETE REFLETIVO",
+    "unidade": "UN",
+    "palavras_chave": ["colete", "refletivo", "sinalizacao", "colete refletivo"],
+    "atributos": [
+      { "chave": "tamanho", "nome": "Tamanho", "ordem": 1, "obrigatorio": true, "opcoes": [["P","P"],["M","M"],["G","G"],["GG","GG"],["XG","XG"]] },
+      { "chave": "material", "nome": "Material do tecido", "ordem": 2, "obrigatorio": true, "opcoes": [["Poliéster","PES"],["Algodão","ALG"],["Tela mesh","MESH"]], "sugestao_ia": "Poliéster" },
+      { "chave": "cor", "nome": "Cor", "ordem": 3, "obrigatorio": true, "opcoes": [["Verde neon","VD-NEO"],["Laranja","LJ"],["Amarelo limão","AM-LIM"]] },
+      { "chave": "borda", "nome": "Borda", "ordem": 4, "obrigatorio": false, "opcoes": [["Sem borda","S/BORD"],["Com borda","C/BORD"]], "sugestao_ia": "Sem borda" },
+      { "chave": "fechamento", "nome": "Fechamento", "ordem": 5, "obrigatorio": true, "opcoes": [["Zíper","ZP"],["Velcro","VC"],["Botão de pressão","BT"]], "sugestao_ia": "Zíper" },
+      { "chave": "classe_refletividade", "nome": "Classe de refletividade", "ordem": 6, "obrigatorio": true, "opcoes": [["2","CL2"],["3","CL3"]] },
+      { "chave": "norma", "nome": "Norma técnica", "ordem": 7, "obrigatorio": false, "opcoes": [["ABNT NBR 15292","NBR15292"]], "sugestao_ia": "ABNT NBR 15292", "fora_da_descricao": true }
+    ],
+    "ncm_regras": [
+      { "quando": { "material": "Poliéster" }, "ncm": "6211.33.00", "confianca": 0.94, "rgi": ["RGI 1", "RGI 6"], "texto": "Colete de uso profissional em tecido de fibra sintética (poliéster): posição 62.11, subposição de fibras sintéticas ou artificiais." },
+      { "quando": { "material": "Tela mesh" }, "ncm": "6211.33.00", "confianca": 0.82, "rgi": ["RGI 1", "RGI 6"], "texto": "Tela mesh normalmente é de poliéster, mas a composição não foi informada pelo fornecedor." },
+      { "quando": { "material": "Algodão" }, "ncm": "6211.32.00", "confianca": 0.92, "rgi": ["RGI 1", "RGI 6"], "texto": "Colete de uso profissional em tecido de algodão: posição 62.11, subposição de algodão." }
+    ],
+    "ncm_sem_regra": { "ncm": "6211.33.00", "confianca": 0.6, "pergunta": "material", "texto": "Sem a composição do tecido não dá para fechar a subposição." }
+  },
+  {
+    "id": 2,
+    "grupo": "EPI",
+    "subgrupo": "Proteção das mãos",
+    "nome": "Luva de proteção",
+    "prefixo": "LUVA",
+    "unidade": "PR",
+    "palavras_chave": ["luva", "luvas"],
+    "atributos": [
+      { "chave": "material", "nome": "Material", "ordem": 1, "obrigatorio": true, "opcoes": [["Vaqueta","VAQ"],["Raspa","RASPA"],["Nitrílica","NITR"],["Látex","LATEX"],["Malha pigmentada","MALHA PIG"]] },
+      { "chave": "tamanho", "nome": "Tamanho", "ordem": 2, "obrigatorio": true, "opcoes": [["7","T7"],["8","T8"],["9","T9"],["10","T10"]] },
+      { "chave": "punho", "nome": "Punho", "ordem": 3, "obrigatorio": false, "opcoes": [["Curto","PCT"],["Longo","PLG"]], "sugestao_ia": "Curto" },
+      { "chave": "ca", "nome": "Nº do CA", "ordem": 4, "obrigatorio": true, "livre": true, "fora_da_descricao": false, "abrev_prefixo": "CA" }
+    ],
+    "ncm_regras": [
+      { "quando": { "material": "Vaqueta" }, "ncm": "4203.29.00", "confianca": 0.95, "rgi": ["RGI 1", "RGI 6"], "texto": "Luva de couro (vaqueta) para proteção: posição 42.03, outras luvas." },
+      { "quando": { "material": "Raspa" }, "ncm": "4203.29.00", "confianca": 0.93, "rgi": ["RGI 1", "RGI 6"], "texto": "Raspa é couro: posição 42.03, outras luvas." },
+      { "quando": { "material": "Nitrílica" }, "ncm": "4015.19.00", "confianca": 0.86, "rgi": ["RGI 1", "RGI 3a"], "texto": "Borracha nitrílica vulcanizada, posição 40.15. Confirme se não é luva de malha com banho de nitrílica (seria 61.16)." },
+      { "quando": { "material": "Látex" }, "ncm": "4015.19.00", "confianca": 0.91, "rgi": ["RGI 1", "RGI 6"], "texto": "Luva de borracha vulcanizada (látex) que não é cirúrgica: 4015.19.00." },
+      { "quando": { "material": "Malha pigmentada" }, "ncm": "6116.10.00", "confianca": 0.88, "rgi": ["RGI 1", "RGI 6"], "texto": "Luva de malha impregnada ou recoberta de plástico ou borracha: 6116.10.00." }
+    ],
+    "ncm_sem_regra": { "ncm": null, "confianca": 0.4, "pergunta": "material", "texto": "O material define o capítulo (couro, borracha ou malha)." }
+  },
+  {
+    "id": 3,
+    "grupo": "EPI",
+    "subgrupo": "Proteção da cabeça",
+    "nome": "Capacete de segurança",
+    "prefixo": "CAPACETE SEG",
+    "unidade": "UN",
+    "palavras_chave": ["capacete"],
+    "atributos": [
+      { "chave": "cor", "nome": "Cor", "ordem": 1, "obrigatorio": true, "opcoes": [["Branco","BR"],["Amarelo","AM"],["Azul","AZ"],["Vermelho","VM"],["Verde","VD"],["Cinza","CZ"]] },
+      { "chave": "classe", "nome": "Classe", "ordem": 2, "obrigatorio": true, "opcoes": [["A","CL-A"],["B","CL-B"]], "sugestao_ia": "B" },
+      { "chave": "aba", "nome": "Aba", "ordem": 3, "obrigatorio": true, "opcoes": [["Frontal","ABA FRONT"],["Total","ABA TOT"]], "sugestao_ia": "Frontal" },
+      { "chave": "jugular", "nome": "Jugular", "ordem": 4, "obrigatorio": false, "opcoes": [["Com jugular","C/JUG"],["Sem jugular","S/JUG"]], "sugestao_ia": "Com jugular" },
+      { "chave": "ca", "nome": "Nº do CA", "ordem": 5, "obrigatorio": true, "livre": true, "abrev_prefixo": "CA" }
+    ],
+    "ncm_regras": [
+      { "quando": {}, "ncm": "6506.10.00", "confianca": 0.97, "rgi": ["RGI 1", "RGI 6"], "texto": "Capacete de proteção: subposição específica 6506.10.00." }
+    ],
+    "ncm_sem_regra": { "ncm": "6506.10.00", "confianca": 0.97, "texto": "Capacete de proteção: subposição específica 6506.10.00." }
+  },
+  {
+    "id": 4,
+    "grupo": "EPI",
+    "subgrupo": "Proteção dos pés",
+    "nome": "Calçado de segurança",
+    "prefixo": "BOTINA SEG",
+    "unidade": "PR",
+    "palavras_chave": ["botina", "bota", "calcado", "sapato de seguranca"],
+    "atributos": [
+      { "chave": "numero", "nome": "Número", "ordem": 1, "obrigatorio": true, "opcoes": [["36","N36"],["37","N37"],["38","N38"],["39","N39"],["40","N40"],["41","N41"],["42","N42"],["43","N43"],["44","N44"],["45","N45"]] },
+      { "chave": "material", "nome": "Material do cabedal", "ordem": 2, "obrigatorio": true, "opcoes": [["Couro","CRO"],["PVC","PVC"]], "sugestao_ia": "Couro" },
+      { "chave": "biqueira", "nome": "Biqueira", "ordem": 3, "obrigatorio": true, "opcoes": [["Aço","BQ ACO"],["Composite","BQ COMP"],["Sem biqueira","S/BQ"]] },
+      { "chave": "fechamento", "nome": "Fechamento", "ordem": 4, "obrigatorio": false, "opcoes": [["Elástico","ELAST"],["Cadarço","CAD"]], "sugestao_ia": "Elástico" },
+      { "chave": "ca", "nome": "Nº do CA", "ordem": 5, "obrigatorio": true, "livre": true, "abrev_prefixo": "CA" }
+    ],
+    "ncm_regras": [
+      { "quando": { "material": "Couro", "biqueira": "Aço" }, "ncm": "6403.40.00", "confianca": 0.95, "rgi": ["RGI 1", "RGI 6"], "texto": "Cabedal de couro com biqueira protetora de metal: 6403.40.00." },
+      { "quando": { "material": "Couro", "biqueira": "Composite" }, "ncm": "6403.99.90", "confianca": 0.84, "rgi": ["RGI 1", "RGI 6"], "texto": "Biqueira não metálica tira o item da 6403.40; cai em outros calçados de couro. Confirme a altura do cano." },
+      { "quando": { "material": "Couro", "biqueira": "Sem biqueira" }, "ncm": "6403.99.90", "confianca": 0.9, "rgi": ["RGI 1", "RGI 6"], "texto": "Outros calçados com parte superior de couro natural." },
+      { "quando": { "material": "PVC" }, "ncm": "6401.92.00", "confianca": 0.88, "rgi": ["RGI 1", "RGI 6"], "texto": "Calçado impermeável de plástico que cobre o tornozelo: 6401.92.00." }
+    ],
+    "ncm_sem_regra": { "ncm": null, "confianca": 0.4, "pergunta": "biqueira", "texto": "A biqueira (metal ou não) muda a subposição." }
+  },
+  {
+    "id": 5,
+    "grupo": "Materiais de construção",
+    "subgrupo": "Aglomerantes",
+    "nome": "Cimento Portland",
+    "prefixo": "CIMENTO",
+    "unidade": "SC",
+    "palavras_chave": ["cimento", "cp ii", "cp-ii", "cp v", "cp iii"],
+    "atributos": [
+      { "chave": "tipo", "nome": "Tipo", "ordem": 1, "obrigatorio": true, "opcoes": [["CP II-E-32","CP II-E-32"],["CP II-F-32","CP II-F-32"],["CP III-40 RS","CP III-40"],["CP V-ARI","CP V-ARI"]] },
+      { "chave": "embalagem", "nome": "Embalagem", "ordem": 2, "obrigatorio": true, "opcoes": [["Saco 50 kg","SC 50KG"],["Saco 25 kg","SC 25KG"],["Granel","GRANEL"]], "sugestao_ia": "Saco 50 kg" }
+    ],
+    "ncm_regras": [
+      { "quando": {}, "ncm": "2523.29.10", "confianca": 0.93, "rgi": ["RGI 1", "RGI 6"], "texto": "Cimento Portland comum, cinzento, não branco: 2523.29.10." }
+    ],
+    "ncm_sem_regra": { "ncm": "2523.29.10", "confianca": 0.93, "texto": "Cimento Portland comum: 2523.29.10." }
+  },
+  {
+    "id": 6,
+    "grupo": "Hidráulica",
+    "subgrupo": "Tubos",
+    "nome": "Tubo de PVC",
+    "prefixo": "TUBO PVC",
+    "unidade": "BR",
+    "palavras_chave": ["tubo", "cano", "pvc"],
+    "atributos": [
+      { "chave": "tipo", "nome": "Tipo", "ordem": 1, "obrigatorio": true, "opcoes": [["Soldável","SOLD"],["Esgoto","ESG"],["Roscável","ROSC"]] },
+      { "chave": "diametro", "nome": "Diâmetro", "ordem": 2, "obrigatorio": true, "opcoes": [["20 mm","20MM"],["25 mm","25MM"],["32 mm","32MM"],["50 mm","50MM"],["75 mm","75MM"],["100 mm","100MM"]] },
+      { "chave": "comprimento", "nome": "Comprimento da barra", "ordem": 3, "obrigatorio": true, "opcoes": [["6 m","6M"],["3 m","3M"]], "sugestao_ia": "6 m" }
+    ],
+    "ncm_regras": [
+      { "quando": {}, "ncm": "3917.23.00", "confianca": 0.95, "rgi": ["RGI 1", "RGI 6"], "texto": "Tubo rígido de polímeros de cloreto de vinila: 3917.23.00." }
+    ],
+    "ncm_sem_regra": { "ncm": "3917.23.00", "confianca": 0.95, "texto": "Tubo rígido de PVC: 3917.23.00." }
+  }
+]

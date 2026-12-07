@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nome": "Nadjane Souza", "email": "nadjane@vilaboa.com.br", "perfil": "cadastro", "setor": "Almoxarifado · Obra Goiânia Norte", "senha_demo": true, "ativo": true },
+  { "id": 2, "nome": "Ricardo Almeida", "email": "ricardo@vilaboa.com.br", "perfil": "aprovacao", "setor": "Suprimentos", "senha_demo": true, "ativo": true },
+  { "id": 3, "nome": "Fernanda Lima", "email": "fernanda@vilaboa.com.br", "perfil": "aprovacao", "setor": "Fiscal / Tributário", "senha_demo": true, "ativo": true },
+  { "id": 4, "nome": "Paulo Mendes", "email": "paulo@vilaboa.com.br", "perfil": "consulta", "setor": "Compras", "senha_demo": true, "ativo": true }
+]

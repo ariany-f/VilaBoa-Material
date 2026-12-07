@@ -1,0 +1,15 @@
+{
+  "tenant": "vilaboa-mondego",
+  "productName": "Catálogo VB",
+  "assistantName": "Hermes",
+  "empresa": "Vila Boa · Mondego",
+  "marcas": [
+    { "nome": "Vila Boa", "light": "img/logo-vilaboa-horizontal-v2.png", "dark": "img/logo-vilaboa-white.png" },
+    { "nome": "Mondego", "light": null, "dark": null }
+  ],
+  "logo": { "light": "img/logo-vilaboa-horizontal-v2.png", "dark": "img/logo-vilaboa-white.png", "mark": "img/favicon.jpg" },
+  "colors": {
+    "light": { "brand": "#b4233a", "brand-on": "#ffffff", "brand-soft": "#fbecee", "brand-ink": "#9f1d31", "brand-deep": "#2a1216" },
+    "dark":  { "brand": "#f0566b", "brand-on": "#1c0509", "brand-soft": "#3a1219", "brand-ink": "#ff8b9b", "brand-deep": "#2a1216" }
+  }
+}

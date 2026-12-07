@@ -1,0 +1,1479 @@
+[
+    {
+        "id": 1,
+        "classe_id": 6,
+        "classe_nome": "Tubo de PVC",
+        "classe_caminho": "Hidráulica › Tubos",
+        "unidade": "BR",
+        "atributos": {
+            "tipo": {
+                "valor": "Soldável",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "diametro": {
+                "valor": "25 mm",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "comprimento": {
+                "valor": "6 m",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "TUBO PVC SOLD 25MM 6M",
+        "descricao_longa": "TUBO DE PVC\nTIPO: SOLDAVEL · DIAMETRO: 25 MM · COMPRIMENTO DA BARRA: 6 M",
+        "ncm": {
+            "ncm": "3917.23.00",
+            "descricao": "De polímeros de cloreto de vinila",
+            "caminho": [
+                "Cap. 39 · Plásticos e suas obras",
+                "39.17 · Tubos e seus acessórios, de plástico",
+                "3917.2 · Tubos rígidos"
+            ],
+            "confianca": 0.95,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Tubo rígido de polímeros de cloreto de vinila: 3917.23.00.",
+            "alternativas": [],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102602",
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-06-30T09:10:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-06-30T09:10:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-06-30T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-07-01T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-07-01T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102602"
+            }
+        ],
+        "atualizado_em": "2026-07-01T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-06-30T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-07-01T14:21:00-03:00"
+    },
+    {
+        "id": 2,
+        "classe_id": 5,
+        "classe_nome": "Cimento Portland",
+        "classe_caminho": "Materiais de construção › Aglomerantes",
+        "unidade": "SC",
+        "atributos": {
+            "tipo": {
+                "valor": "CP II-E-32",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "embalagem": {
+                "valor": "Saco 50 kg",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "CIMENTO CP II-E-32 SC 50KG",
+        "descricao_longa": "CIMENTO PORTLAND\nTIPO: CP II-E-32 · EMBALAGEM: SACO 50 KG",
+        "ncm": {
+            "ncm": "2523.29.10",
+            "descricao": "Comum",
+            "caminho": [
+                "Cap. 25 · Sal; enxofre; terras e pedras; gesso, cal e cimento",
+                "25.23 · Cimentos hidráulicos",
+                "2523.29 · Outros cimentos Portland"
+            ],
+            "confianca": 0.93,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Cimento Portland comum, cinzento, não branco: 2523.29.10.",
+            "alternativas": [],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102590",
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-07-10T09:11:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-07-10T09:11:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-07-10T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-07-11T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-07-11T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102590"
+            }
+        ],
+        "atualizado_em": "2026-07-11T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-07-10T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-07-11T14:21:00-03:00"
+    },
+    {
+        "id": 3,
+        "classe_id": 3,
+        "classe_nome": "Capacete de segurança",
+        "classe_caminho": "EPI › Proteção da cabeça",
+        "unidade": "UN",
+        "atributos": {
+            "cor": {
+                "valor": "Branco",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "classe": {
+                "valor": "B",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "aba": {
+                "valor": "Frontal",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "jugular": {
+                "valor": "Com jugular",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "ca": {
+                "valor": "31469",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "CAPACETE SEG BR CL-B ABA FRONT CA31469",
+        "descricao_longa": "CAPACETE DE SEGURANCA\nCOR: BRANCO · CLASSE: B · ABA: FRONTAL · JUGULAR: COM JUGULAR · Nº DO CA: 31469",
+        "ncm": {
+            "ncm": "6506.10.00",
+            "descricao": "Capacetes e artefatos de uso semelhante, de proteção",
+            "caminho": [
+                "Cap. 65 · Chapéus e artefatos de uso semelhante",
+                "65.06 · Outros chapéus e artefatos de uso semelhante"
+            ],
+            "confianca": 0.97,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Capacete de proteção: subposição específica 6506.10.00.",
+            "alternativas": [],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102610",
+        "solicitante": {
+            "id": 2,
+            "nome": "Ricardo Almeida"
+        },
+        "criado_em": "2026-08-09T09:12:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-08-09T09:12:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-08-09T11:00:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-08-10T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-08-10T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102610"
+            }
+        ],
+        "atualizado_em": "2026-08-10T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-08-09T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-08-10T14:21:00-03:00"
+    },
+    {
+        "id": 4,
+        "classe_id": 2,
+        "classe_nome": "Luva de proteção",
+        "classe_caminho": "EPI › Proteção das mãos",
+        "unidade": "PR",
+        "atributos": {
+            "material": {
+                "valor": "Vaqueta",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "tamanho": {
+                "valor": "9",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "punho": {
+                "valor": "Curto",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "ca": {
+                "valor": "15532",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "LUVA VAQ T9 PCT CA15532",
+        "descricao_longa": "LUVA DE PROTECAO\nMATERIAL: VAQUETA · TAMANHO: 9 · PUNHO: CURTO · Nº DO CA: 15532",
+        "ncm": {
+            "ncm": "4203.29.00",
+            "descricao": "Outras",
+            "caminho": [
+                "Cap. 42 · Obras de couro",
+                "42.03 · Vestuário e acessórios de couro",
+                "4203.2 · Luvas, mitenes e semelhantes"
+            ],
+            "confianca": 0.95,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Luva de couro (vaqueta) para proteção: posição 42.03, outras luvas.",
+            "alternativas": [
+                {
+                    "ncm": "4015.19.00",
+                    "motivo": "Valeria se Material = Látex",
+                    "descricao": "Outras"
+                },
+                {
+                    "ncm": "6116.10.00",
+                    "motivo": "Valeria se Material = Malha pigmentada",
+                    "descricao": "Impregnadas, revestidas ou recobertas de plástico ou de borracha"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102655",
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-09-03T09:13:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-09-03T09:13:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-09-03T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-09-04T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-09-04T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102655"
+            }
+        ],
+        "atualizado_em": "2026-09-04T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-09-03T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-09-04T14:21:00-03:00"
+    },
+    {
+        "id": 5,
+        "classe_id": 4,
+        "classe_nome": "Calçado de segurança",
+        "classe_caminho": "EPI › Proteção dos pés",
+        "unidade": "PR",
+        "atributos": {
+            "numero": {
+                "valor": "42",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "material": {
+                "valor": "Couro",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "biqueira": {
+                "valor": "Aço",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "fechamento": {
+                "valor": "Elástico",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "ca": {
+                "valor": "40377",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "BOTINA SEG N42 CRO BQ ACO ELAST CA40377",
+        "descricao_longa": "CALCADO DE SEGURANCA\nNUMERO: 42 · MATERIAL DO CABEDAL: COURO · BIQUEIRA: ACO · FECHAMENTO: ELASTICO · Nº DO CA: 40377",
+        "ncm": {
+            "ncm": "6403.40.00",
+            "descricao": "Outros calçados, com biqueira protetora de metal",
+            "caminho": [
+                "Cap. 64 · Calçados",
+                "64.03 · Calçados com parte superior de couro natural"
+            ],
+            "confianca": 0.95,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Cabedal de couro com biqueira protetora de metal: 6403.40.00.",
+            "alternativas": [
+                {
+                    "ncm": "6403.99.90",
+                    "motivo": "Valeria se Material do cabedal = Couro e Biqueira = Sem biqueira",
+                    "descricao": "Outros"
+                },
+                {
+                    "ncm": "6401.92.00",
+                    "motivo": "Valeria se Material do cabedal = PVC",
+                    "descricao": "Que cubram o tornozelo, mas não o joelho"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102688",
+        "solicitante": {
+            "id": 2,
+            "nome": "Ricardo Almeida"
+        },
+        "criado_em": "2026-09-28T09:14:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-09-28T09:14:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-09-28T11:00:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-09-29T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-09-29T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102688"
+            }
+        ],
+        "atualizado_em": "2026-09-29T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-09-28T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-09-29T14:21:00-03:00"
+    },
+    {
+        "id": 6,
+        "classe_id": 1,
+        "classe_nome": "Colete refletivo de sinalização",
+        "classe_caminho": "EPI › Vestimenta de sinalização",
+        "unidade": "UN",
+        "atributos": {
+            "tamanho": {
+                "valor": "G",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "material": {
+                "valor": "Poliéster",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "cor": {
+                "valor": "Laranja",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "borda": {
+                "valor": "Sem borda",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "fechamento": {
+                "valor": "Zíper",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "classe_refletividade": {
+                "valor": "2",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "norma": {
+                "valor": "ABNT NBR 15292",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "COLETE REFLETIVO G PES LJ S/BORD ZP CL2",
+        "descricao_longa": "COLETE REFLETIVO DE SINALIZACAO\nTAMANHO: G · MATERIAL DO TECIDO: POLIESTER · COR: LARANJA · BORDA: SEM BORDA · FECHAMENTO: ZIPER · CLASSE DE REFLETIVIDADE: 2 · NORMA TECNICA: ABNT NBR 15292",
+        "ncm": {
+            "ncm": "6211.33.00",
+            "descricao": "De fibras sintéticas ou artificiais",
+            "caminho": [
+                "Cap. 62 · Vestuário, exceto de malha",
+                "62.11 · Outros vestuários",
+                "6211.3 · Outros vestuários, de uso masculino"
+            ],
+            "confianca": 0.94,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Colete de uso profissional em tecido de fibra sintética (poliéster): posição 62.11, subposição de fibras sintéticas ou artificiais.",
+            "alternativas": [
+                {
+                    "ncm": "6211.32.00",
+                    "motivo": "Valeria se Material do tecido = Algodão",
+                    "descricao": "De algodão"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102701",
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-10-23T09:15:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-10-23T09:15:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-10-23T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-10-24T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-10-24T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102701"
+            }
+        ],
+        "atualizado_em": "2026-10-24T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-10-23T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-10-24T14:21:00-03:00"
+    },
+    {
+        "id": 7,
+        "classe_id": 1,
+        "classe_nome": "Colete refletivo de sinalização",
+        "classe_caminho": "EPI › Vestimenta de sinalização",
+        "unidade": "UN",
+        "atributos": {
+            "tamanho": {
+                "valor": "GG",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "material": {
+                "valor": "Poliéster",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "cor": {
+                "valor": "Verde neon",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "borda": {
+                "valor": "Sem borda",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "fechamento": {
+                "valor": "Velcro",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "classe_refletividade": {
+                "valor": "2",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "norma": {
+                "valor": "ABNT NBR 15292",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "COLETE REFLETIVO GG PES VD-NEO VC CL2",
+        "descricao_longa": "COLETE REFLETIVO DE SINALIZACAO\nTAMANHO: GG · MATERIAL DO TECIDO: POLIESTER · COR: VERDE NEON · BORDA: SEM BORDA · FECHAMENTO: VELCRO · CLASSE DE REFLETIVIDADE: 2 · NORMA TECNICA: ABNT NBR 15292",
+        "ncm": {
+            "ncm": "6211.33.00",
+            "descricao": "De fibras sintéticas ou artificiais",
+            "caminho": [
+                "Cap. 62 · Vestuário, exceto de malha",
+                "62.11 · Outros vestuários",
+                "6211.3 · Outros vestuários, de uso masculino"
+            ],
+            "confianca": 0.94,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Colete de uso profissional em tecido de fibra sintética (poliéster): posição 62.11, subposição de fibras sintéticas ou artificiais.",
+            "alternativas": [
+                {
+                    "ncm": "6211.32.00",
+                    "motivo": "Valeria se Material do tecido = Algodão",
+                    "descricao": "De algodão"
+                }
+            ],
+            "historico_familia": {
+                "ncm": "6211.33.00",
+                "itens": 1
+            },
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102714",
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-11-07T09:16:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-11-07T09:16:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-11-07T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-11-08T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-11-08T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102714"
+            }
+        ],
+        "atualizado_em": "2026-11-08T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-11-07T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-11-08T14:21:00-03:00"
+    },
+    {
+        "id": 8,
+        "classe_id": 6,
+        "classe_nome": "Tubo de PVC",
+        "classe_caminho": "Hidráulica › Tubos",
+        "unidade": "BR",
+        "atributos": {
+            "tipo": {
+                "valor": "Esgoto",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "diametro": {
+                "valor": "100 mm",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "comprimento": {
+                "valor": "6 m",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "TUBO PVC ESG 100MM 6M",
+        "descricao_longa": "TUBO DE PVC\nTIPO: ESGOTO · DIAMETRO: 100 MM · COMPRIMENTO DA BARRA: 6 M",
+        "ncm": {
+            "ncm": "3917.23.00",
+            "descricao": "De polímeros de cloreto de vinila",
+            "caminho": [
+                "Cap. 39 · Plásticos e suas obras",
+                "39.17 · Tubos e seus acessórios, de plástico",
+                "3917.2 · Tubos rígidos"
+            ],
+            "confianca": 0.95,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Tubo rígido de polímeros de cloreto de vinila: 3917.23.00.",
+            "alternativas": [],
+            "historico_familia": {
+                "ncm": "3917.23.00",
+                "itens": 1
+            },
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "enviado_rm",
+        "codigo_erp": "102721",
+        "solicitante": {
+            "id": 2,
+            "nome": "Ricardo Almeida"
+        },
+        "criado_em": "2026-11-16T09:17:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-11-16T09:17:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-11-16T11:00:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-11-17T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-11-17T14:21:00-03:00",
+                "quem": "Integração",
+                "acao": "Enviado ao RM",
+                "detalhe": "Código 102721"
+            }
+        ],
+        "atualizado_em": "2026-11-17T14:21:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-11-16T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "enviado_em": "2026-11-17T14:21:00-03:00"
+    },
+    {
+        "id": 9,
+        "classe_id": 5,
+        "classe_nome": "Cimento Portland",
+        "classe_caminho": "Materiais de construção › Aglomerantes",
+        "unidade": "SC",
+        "atributos": {
+            "tipo": {
+                "valor": "CP V-ARI",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "embalagem": {
+                "valor": "Saco 50 kg",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "CIMENTO CP V-ARI SC 50KG",
+        "descricao_longa": "CIMENTO PORTLAND\nTIPO: CP V-ARI · EMBALAGEM: SACO 50 KG",
+        "ncm": {
+            "ncm": "2523.29.10",
+            "descricao": "Comum",
+            "caminho": [
+                "Cap. 25 · Sal; enxofre; terras e pedras; gesso, cal e cimento",
+                "25.23 · Cimentos hidráulicos",
+                "2523.29 · Outros cimentos Portland"
+            ],
+            "confianca": 0.93,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Cimento Portland comum, cinzento, não branco: 2523.29.10.",
+            "alternativas": [],
+            "historico_familia": {
+                "ncm": "2523.29.10",
+                "itens": 1
+            },
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "erro_integracao",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 2,
+            "nome": "Ricardo Almeida"
+        },
+        "criado_em": "2026-11-28T09:18:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-11-28T09:18:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-11-28T11:00:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-11-29T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            },
+            {
+                "quando": "2026-11-29T14:30:00-03:00",
+                "quem": "Integração",
+                "acao": "Erro na integração",
+                "detalhe": "HTTP 503: serviço de produtos do RM indisponível (timeout 30s)"
+            }
+        ],
+        "atualizado_em": "2026-11-29T14:30:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-11-28T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida",
+        "erro_integracao": {
+            "sistema": "TOTVS RM",
+            "mensagem": "HTTP 503: serviço de produtos do RM indisponível (timeout 30s)",
+            "quando": "2026-11-29T14:30:00-03:00"
+        }
+    },
+    {
+        "id": 10,
+        "classe_id": 2,
+        "classe_nome": "Luva de proteção",
+        "classe_caminho": "EPI › Proteção das mãos",
+        "unidade": "PR",
+        "atributos": {
+            "material": {
+                "valor": "Nitrílica",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "tamanho": {
+                "valor": "8",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "punho": {
+                "valor": "Longo",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "ca": {
+                "valor": "38233",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "LUVA NITR T8 PLG CA38233",
+        "descricao_longa": "LUVA DE PROTECAO\nMATERIAL: NITRILICA · TAMANHO: 8 · PUNHO: LONGO · Nº DO CA: 38233",
+        "ncm": {
+            "ncm": "4015.19.00",
+            "descricao": "Outras",
+            "caminho": [
+                "Cap. 40 · Borracha e suas obras",
+                "40.15 · Vestuário e acessórios de borracha vulcanizada",
+                "4015.1 · Luvas, mitenes e semelhantes"
+            ],
+            "confianca": 0.86,
+            "selo": "revisar",
+            "rgi": [
+                "RGI 1",
+                "RGI 3a"
+            ],
+            "justificativa": "Borracha nitrílica vulcanizada, posição 40.15. Confirme se não é luva de malha com banho de nitrílica (seria 61.16).",
+            "alternativas": [
+                {
+                    "ncm": "4203.29.00",
+                    "motivo": "Valeria se Material = Raspa",
+                    "descricao": "Outras"
+                },
+                {
+                    "ncm": "6116.10.00",
+                    "motivo": "Valeria se Material = Malha pigmentada",
+                    "descricao": "Impregnadas, revestidas ou recobertas de plástico ou de borracha"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "em_aprovacao",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-12-04T09:19:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-12-04T09:19:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-12-04T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            }
+        ],
+        "atualizado_em": "2026-12-04T11:00:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-12-04T11:00:00-03:00"
+    },
+    {
+        "id": 11,
+        "classe_id": 4,
+        "classe_nome": "Calçado de segurança",
+        "classe_caminho": "EPI › Proteção dos pés",
+        "unidade": "PR",
+        "atributos": {
+            "numero": {
+                "valor": "40",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "material": {
+                "valor": "Couro",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "biqueira": {
+                "valor": "Composite",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "fechamento": {
+                "valor": "Cadarço",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "ca": {
+                "valor": "41210",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "BOTINA SEG N40 CRO BQ COMP CAD CA41210",
+        "descricao_longa": "CALCADO DE SEGURANCA\nNUMERO: 40 · MATERIAL DO CABEDAL: COURO · BIQUEIRA: COMPOSITE · FECHAMENTO: CADARCO · Nº DO CA: 41210",
+        "ncm": {
+            "ncm": "6403.99.90",
+            "descricao": "Outros",
+            "caminho": [
+                "Cap. 64 · Calçados",
+                "64.03 · Calçados com parte superior de couro natural",
+                "6403.99 · Outros"
+            ],
+            "confianca": 0.84,
+            "selo": "revisar",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Biqueira não metálica tira o item da 6403.40; cai em outros calçados de couro. Confirme a altura do cano.",
+            "alternativas": [
+                {
+                    "ncm": "6403.40.00",
+                    "motivo": "Valeria se Material do cabedal = Couro e Biqueira = Aço",
+                    "descricao": "Outros calçados, com biqueira protetora de metal"
+                },
+                {
+                    "ncm": "6401.92.00",
+                    "motivo": "Valeria se Material do cabedal = PVC",
+                    "descricao": "Que cubram o tornozelo, mas não o joelho"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "em_aprovacao",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-12-05T09:20:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-12-05T09:20:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-12-05T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            }
+        ],
+        "atualizado_em": "2026-12-05T11:00:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-12-05T11:00:00-03:00"
+    },
+    {
+        "id": 12,
+        "classe_id": 6,
+        "classe_nome": "Tubo de PVC",
+        "classe_caminho": "Hidráulica › Tubos",
+        "unidade": "BR",
+        "atributos": {
+            "tipo": {
+                "valor": "Soldável",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "diametro": {
+                "valor": "50 mm",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "comprimento": {
+                "valor": "6 m",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "TUBO PVC SOLD 50MM 6M",
+        "descricao_longa": "TUBO DE PVC\nTIPO: SOLDAVEL · DIAMETRO: 50 MM · COMPRIMENTO DA BARRA: 6 M",
+        "ncm": {
+            "ncm": "3917.23.00",
+            "descricao": "De polímeros de cloreto de vinila",
+            "caminho": [
+                "Cap. 39 · Plásticos e suas obras",
+                "39.17 · Tubos e seus acessórios, de plástico",
+                "3917.2 · Tubos rígidos"
+            ],
+            "confianca": 0.95,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Tubo rígido de polímeros de cloreto de vinila: 3917.23.00.",
+            "alternativas": [],
+            "historico_familia": {
+                "ncm": "3917.23.00",
+                "itens": 2
+            },
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "em_aprovacao",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 2,
+            "nome": "Ricardo Almeida"
+        },
+        "criado_em": "2026-12-06T09:21:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-12-06T09:21:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-12-06T11:00:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Enviado para aprovação"
+            }
+        ],
+        "atualizado_em": "2026-12-06T11:00:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-12-06T11:00:00-03:00"
+    },
+    {
+        "id": 13,
+        "classe_id": 1,
+        "classe_nome": "Colete refletivo de sinalização",
+        "classe_caminho": "EPI › Vestimenta de sinalização",
+        "unidade": "UN",
+        "atributos": {
+            "tamanho": {
+                "valor": "M",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "material": {
+                "valor": "Tela mesh",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "cor": {
+                "valor": "Amarelo limão",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "borda": {
+                "valor": "Com borda",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "fechamento": {
+                "valor": "Velcro",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "classe_refletividade": {
+                "valor": "3",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "COLETE REFLETIVO M MESH AM-LIM VC CL3",
+        "descricao_longa": "COLETE REFLETIVO DE SINALIZACAO\nTAMANHO: M · MATERIAL DO TECIDO: TELA MESH · COR: AMARELO LIMAO · BORDA: COM BORDA · FECHAMENTO: VELCRO · CLASSE DE REFLETIVIDADE: 3",
+        "ncm": {
+            "ncm": "6211.33.00",
+            "descricao": "De fibras sintéticas ou artificiais",
+            "caminho": [
+                "Cap. 62 · Vestuário, exceto de malha",
+                "62.11 · Outros vestuários",
+                "6211.3 · Outros vestuários, de uso masculino"
+            ],
+            "confianca": 0.82,
+            "selo": "revisar",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Tela mesh normalmente é de poliéster, mas a composição não foi informada pelo fornecedor.",
+            "alternativas": [
+                {
+                    "ncm": "6211.32.00",
+                    "motivo": "Valeria se Material do tecido = Algodão",
+                    "descricao": "De algodão"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "aprovada",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-12-02T09:22:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-12-02T09:22:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-12-02T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-12-03T14:20:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Aprovada"
+            }
+        ],
+        "atualizado_em": "2026-12-03T14:20:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-12-02T11:00:00-03:00",
+        "aprovado_por": "Ricardo Almeida"
+    },
+    {
+        "id": 14,
+        "classe_id": 3,
+        "classe_nome": "Capacete de segurança",
+        "classe_caminho": "EPI › Proteção da cabeça",
+        "unidade": "UN",
+        "atributos": {
+            "cor": {
+                "valor": "Amarelo",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "classe": {
+                "valor": "B",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "aba": {
+                "valor": "Frontal",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "ca": {
+                "valor": "1234",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "CAPACETE SEG AM CL-B ABA FRONT CA1234",
+        "descricao_longa": "CAPACETE DE SEGURANCA\nCOR: AMARELO · CLASSE: B · ABA: FRONTAL · Nº DO CA: 1234",
+        "ncm": {
+            "ncm": "6506.10.00",
+            "descricao": "Capacetes e artefatos de uso semelhante, de proteção",
+            "caminho": [
+                "Cap. 65 · Chapéus e artefatos de uso semelhante",
+                "65.06 · Outros chapéus e artefatos de uso semelhante"
+            ],
+            "confianca": 0.97,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Capacete de proteção: subposição específica 6506.10.00.",
+            "alternativas": [],
+            "historico_familia": {
+                "ncm": "6506.10.00",
+                "itens": 1
+            },
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "devolvida",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-12-01T09:23:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-12-01T09:23:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-12-01T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-12-02T16:02:00-03:00",
+                "quem": "Ricardo Almeida",
+                "acao": "Devolvida",
+                "detalhe": "O CA 1234 não confere com o fabricante. Confirme o número no certificado."
+            }
+        ],
+        "atualizado_em": "2026-12-02T16:02:00-03:00",
+        "faltantes": [],
+        "enviado_aprovacao_em": "2026-12-01T11:00:00-03:00",
+        "motivo_devolucao": "O CA 1234 não confere com o fabricante. Confirme o número no certificado."
+    },
+    {
+        "id": 15,
+        "classe_id": 6,
+        "classe_nome": "Tubo de PVC",
+        "classe_caminho": "Hidráulica › Tubos",
+        "unidade": "BR",
+        "atributos": {
+            "tipo": {
+                "valor": "Roscável",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "diametro": {
+                "valor": "20 mm",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "comprimento": {
+                "valor": "6 m",
+                "origem": "ia",
+                "revisado": false
+            }
+        },
+        "descricao_curta": "TUBO PVC ROSC 20MM 6M",
+        "descricao_longa": "TUBO DE PVC\nTIPO: ROSCAVEL · DIAMETRO: 20 MM · COMPRIMENTO DA BARRA: 6 M",
+        "ncm": {
+            "ncm": "3917.23.00",
+            "descricao": "De polímeros de cloreto de vinila",
+            "caminho": [
+                "Cap. 39 · Plásticos e suas obras",
+                "39.17 · Tubos e seus acessórios, de plástico",
+                "3917.2 · Tubos rígidos"
+            ],
+            "confianca": 0.95,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Tubo rígido de polímeros de cloreto de vinila: 3917.23.00.",
+            "alternativas": [],
+            "historico_familia": {
+                "ncm": "3917.23.00",
+                "itens": 2
+            },
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "rascunho",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-12-07T09:24:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-12-07T09:24:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            }
+        ],
+        "atualizado_em": "2026-12-07T09:24:00-03:00",
+        "faltantes": []
+    },
+    {
+        "id": 16,
+        "classe_id": 2,
+        "classe_nome": "Luva de proteção",
+        "classe_caminho": "EPI › Proteção das mãos",
+        "unidade": "PR",
+        "atributos": {
+            "material": {
+                "valor": "Látex",
+                "origem": "usuario",
+                "revisado": true
+            },
+            "tamanho": {
+                "valor": "7",
+                "origem": "usuario",
+                "revisado": true
+            }
+        },
+        "descricao_curta": "LUVA LATEX T7",
+        "descricao_longa": "LUVA DE PROTECAO\nMATERIAL: LATEX · TAMANHO: 7",
+        "ncm": {
+            "ncm": "4015.19.00",
+            "descricao": "Outras",
+            "caminho": [
+                "Cap. 40 · Borracha e suas obras",
+                "40.15 · Vestuário e acessórios de borracha vulcanizada",
+                "4015.1 · Luvas, mitenes e semelhantes"
+            ],
+            "confianca": 0.91,
+            "selo": "automatico",
+            "rgi": [
+                "RGI 1",
+                "RGI 6"
+            ],
+            "justificativa": "Luva de borracha vulcanizada (látex) que não é cirúrgica: 4015.19.00.",
+            "alternativas": [
+                {
+                    "ncm": "4203.29.00",
+                    "motivo": "Valeria se Material = Raspa",
+                    "descricao": "Outras"
+                },
+                {
+                    "ncm": "6116.10.00",
+                    "motivo": "Valeria se Material = Malha pigmentada",
+                    "descricao": "Impregnadas, revestidas ou recobertas de plástico ou de borracha"
+                }
+            ],
+            "historico_familia": null,
+            "diverge_historico": false,
+            "faltando": null,
+            "modelo": "regras-v1",
+            "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+            "sugerido_em": "2026-12-07T19:54:11-03:00",
+            "decisao": null
+        },
+        "duplicados": [],
+        "status": "descartada",
+        "codigo_erp": null,
+        "solicitante": {
+            "id": 1,
+            "nome": "Nadjane Souza"
+        },
+        "criado_em": "2026-11-25T09:25:00-03:00",
+        "historico": [
+            {
+                "quando": "2026-11-25T09:25:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Rascunho criado pelo Hermes"
+            },
+            {
+                "quando": "2026-11-25T11:00:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Enviado para aprovação"
+            },
+            {
+                "quando": "2026-11-26T08:40:00-03:00",
+                "quem": "Nadjane Souza",
+                "acao": "Descartada",
+                "detalhe": "Item já existe com outro fornecedor"
+            }
+        ],
+        "atualizado_em": "2026-11-26T08:40:00-03:00",
+        "faltantes": [
+            "ca"
+        ],
+        "enviado_aprovacao_em": "2026-11-25T11:00:00-03:00"
+    }
+]

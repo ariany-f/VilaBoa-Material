@@ -1,0 +1,82 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #app { height: 100%; }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  ::selection { background: var(--brand-soft); color: var(--brand-ink); }
+}
+
+@layer components {
+  /* Tipografia */
+  .t-h1 { font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em; }
+  .t-h2 { font-size: 17px; line-height: 24px; font-weight: 600; }
+  .t-small { font-size: 13px; line-height: 18px; }
+  .t-label { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.02em; }
+  .eyebrow { font-size: 11px; line-height: 16px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .t-code { @apply font-mono; font-size: 13px; line-height: 18px; font-weight: 500; }
+  .t-code-small { @apply font-mono; font-size: 12px; line-height: 16px; }
+
+  /* Botões: primário preto, secundário cinza, fantasma, perigo. M=36px, S=32px */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-transparent px-4 font-medium transition-colors select-none whitespace-nowrap;
+    height: 36px; font-size: 14px;
+  }
+  .btn:disabled { @apply opacity-50 cursor-not-allowed; }
+  .btn-sm { height: 32px; padding: 0 12px; font-size: 13px; }
+  .btn-primary { @apply bg-action text-action-on hover:opacity-90; }
+  .btn-secondary { @apply bg-surface-2 text-ink border-border hover:bg-border; }
+  .btn-ghost { @apply bg-transparent text-ink hover:bg-surface-2; }
+  .btn-danger { @apply bg-danger text-white hover:opacity-90; }
+  [data-theme='dark'] .btn-danger { @apply text-black; }
+
+  .card { @apply bg-surface border border-border rounded-lg; }
+  .input {
+    @apply w-full rounded-md border border-border-strong bg-surface text-ink px-3 placeholder:text-ink-muted;
+    height: 36px;
+  }
+  textarea.input { height: auto; padding-top: 8px; padding-bottom: 8px; }
+
+  /* Tabela densa: linha de 44px */
+  .tabela { @apply w-full text-left; }
+  .tabela th { @apply bg-surface-2 text-ink-muted t-label px-3 border-b border-border; height: 36px; }
+  .tabela td { @apply px-3 border-b border-border; height: 44px; }
+  .tabela tbody tr { @apply hover:bg-surface-2 cursor-pointer; }
+
+  .segmento { @apply inline-flex bg-surface-2 border border-border rounded-full p-0.5 gap-0.5; }
+  .segmento button { @apply h-7 px-3 rounded-full t-small font-medium text-ink-muted transition-colors; }
+  .segmento button[aria-pressed='true'] { @apply bg-action text-action-on; }
+
+  .contador { @apply inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full text-[11px] font-semibold; }
+
+  /* Campo que acabou de mudar (evento rascunho.atualizado) */
+  .pisca { animation: pisca 600ms ease-out; }
+}
+
+@keyframes pisca {
+  0% { background: var(--accent-soft); }
+  100% { background: inherit; }
+}
+
+.scroll-fino::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-fino::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+
+@keyframes pensando { 0%, 80%, 100% { opacity: .25 } 40% { opacity: 1 } }
+.pensando span { animation: pensando 1.2s infinite; }
+.pensando span:nth-child(2) { animation-delay: .15s; }
+.pensando span:nth-child(3) { animation-delay: .3s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pisca, .pensando span { animation: none; }
+}

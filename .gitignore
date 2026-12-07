@@ -1,0 +1,25 @@
+# Dependências
+node_modules/
+*/node_modules/
+
+# Builds
+frontend/dist/
+
+# Ambiente
+.env
+backend/config/.env
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dados gravados pelo sistema (os exemplos versionados ficam em backend/data/exemplos)
+backend/data/*
+!backend/data/exemplos/

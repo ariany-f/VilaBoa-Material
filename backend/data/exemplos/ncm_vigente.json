@@ -1,0 +1,20 @@
+{
+  "versao_tabela": "TEC/NCM 2026-12 (amostra de demonstração)",
+  "observacao": "Amostra para o protótipo. Em produção esta tabela vem da sincronização diária com a tabela oficial do Siscomex.",
+  "itens": [
+    { "ncm": "2523.29.10", "descricao": "Comum", "caminho": ["Cap. 25 · Sal; enxofre; terras e pedras; gesso, cal e cimento", "25.23 · Cimentos hidráulicos", "2523.29 · Outros cimentos Portland"], "vigente": true },
+    { "ncm": "2523.29.90", "descricao": "Outros", "caminho": ["Cap. 25 · Sal; enxofre; terras e pedras; gesso, cal e cimento", "25.23 · Cimentos hidráulicos", "2523.29 · Outros cimentos Portland"], "vigente": true },
+    { "ncm": "3917.23.00", "descricao": "De polímeros de cloreto de vinila", "caminho": ["Cap. 39 · Plásticos e suas obras", "39.17 · Tubos e seus acessórios, de plástico", "3917.2 · Tubos rígidos"], "vigente": true },
+    { "ncm": "3926.20.00", "descricao": "Vestuário e seus acessórios (incluindo as luvas, mitenes e semelhantes)", "caminho": ["Cap. 39 · Plásticos e suas obras", "39.26 · Outras obras de plástico"], "vigente": true },
+    { "ncm": "4015.19.00", "descricao": "Outras", "caminho": ["Cap. 40 · Borracha e suas obras", "40.15 · Vestuário e acessórios de borracha vulcanizada", "4015.1 · Luvas, mitenes e semelhantes"], "vigente": true },
+    { "ncm": "4203.29.00", "descricao": "Outras", "caminho": ["Cap. 42 · Obras de couro", "42.03 · Vestuário e acessórios de couro", "4203.2 · Luvas, mitenes e semelhantes"], "vigente": true },
+    { "ncm": "6116.10.00", "descricao": "Impregnadas, revestidas ou recobertas de plástico ou de borracha", "caminho": ["Cap. 61 · Vestuário de malha", "61.16 · Luvas, mitenes e semelhantes, de malha"], "vigente": true },
+    { "ncm": "6211.32.00", "descricao": "De algodão", "caminho": ["Cap. 62 · Vestuário, exceto de malha", "62.11 · Outros vestuários", "6211.3 · Outros vestuários, de uso masculino"], "vigente": true },
+    { "ncm": "6211.33.00", "descricao": "De fibras sintéticas ou artificiais", "caminho": ["Cap. 62 · Vestuário, exceto de malha", "62.11 · Outros vestuários", "6211.3 · Outros vestuários, de uso masculino"], "vigente": true },
+    { "ncm": "6211.43.00", "descricao": "De fibras sintéticas ou artificiais", "caminho": ["Cap. 62 · Vestuário, exceto de malha", "62.11 · Outros vestuários", "6211.4 · Outros vestuários, de uso feminino"], "vigente": true },
+    { "ncm": "6401.92.00", "descricao": "Que cubram o tornozelo, mas não o joelho", "caminho": ["Cap. 64 · Calçados", "64.01 · Calçados impermeáveis de borracha ou plástico"], "vigente": true },
+    { "ncm": "6403.40.00", "descricao": "Outros calçados, com biqueira protetora de metal", "caminho": ["Cap. 64 · Calçados", "64.03 · Calçados com parte superior de couro natural"], "vigente": true },
+    { "ncm": "6403.99.90", "descricao": "Outros", "caminho": ["Cap. 64 · Calçados", "64.03 · Calçados com parte superior de couro natural", "6403.99 · Outros"], "vigente": true },
+    { "ncm": "6506.10.00", "descricao": "Capacetes e artefatos de uso semelhante, de proteção", "caminho": ["Cap. 65 · Chapéus e artefatos de uso semelhante", "65.06 · Outros chapéus e artefatos de uso semelhante"], "vigente": true }
+  ]
+}

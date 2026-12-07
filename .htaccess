@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Bloqueia acesso direto a pastas internas
+    RewriteRule ^backend/data/ - [F,L]
+    RewriteRule ^backend/services/ - [F,L]
+    RewriteRule ^backend/config/ - [F,L]
+    RewriteRule ^backend/database/ - [F,L]
+    RewriteRule ^frontend/ - [F,L]
+    RewriteRule ^docs/ - [F,L]
+    RewriteRule ^\.git - [F,L]
+
+    # Estáticos direto de backend/public
+    RewriteRule ^assets/(.*)$ backend/public/assets/$1 [L]
+    RewriteRule ^img/(.*)$ backend/public/img/$1 [L]
+
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+
+    # API e rotas da SPA
+    RewriteRule ^api/(.*)$ backend/public/index.php [L,QSA]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ backend/public/index.php [L,QSA]
+</IfModule>
+
+# Streaming do chat (SSE) sem compressão
+<IfModule mod_deflate.c>
+    SetEnvIfNoCase Request_URI "/api/hermes/chat" no-gzip dont-vary
+</IfModule>

@@ -26,13 +26,15 @@ class Banco
         if (!is_dir($exemplos)) return;
         foreach (glob($exemplos . '/*.json') as $arquivo) {
             $destino = self::pasta() . '/' . basename($arquivo);
-            if (!is_file($destino)) copy($arquivo, $destino);
+            if (!is_file($destino)) @copy($arquivo, $destino);
         }
     }
 
     public static function ler(string $nome): array
     {
         $arquivo = self::pasta() . "/$nome.json";
+        // Sem o arquivo gravado (ex.: backend/data sem permissão de escrita), lê o exemplo versionado
+        if (!is_file($arquivo)) $arquivo = self::pasta() . "/exemplos/$nome.json";
         if (!is_file($arquivo)) return [];
         $fp = fopen($arquivo, 'r');
         flock($fp, LOCK_SH);
@@ -46,7 +48,10 @@ class Banco
     public static function gravar(string $nome, array $dados): void
     {
         $arquivo = self::pasta() . "/$nome.json";
-        $fp = fopen($arquivo, 'c+');
+        $fp = @fopen($arquivo, 'c+');
+        if ($fp === false) {
+            throw new \RuntimeException('Sem permissão para gravar em backend/data. Rode: chmod 775 backend/data');
+        }
         flock($fp, LOCK_EX);
         ftruncate($fp, 0);
         rewind($fp);

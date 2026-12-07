@@ -101,6 +101,11 @@ function tentarEnvioRm(array $m, array $u, CatalogoService $c, IntegracaoService
     return $c->salvar($m);
 }
 
+set_exception_handler(function (\Throwable $e) {
+    if (!headers_sent()) { http_response_code(500); header('Content-Type: application/json; charset=utf-8'); }
+    echo json_encode(['sucesso' => false, 'mensagem' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
+});
+
 // --------------------------------------------------------------- rotas públicas
 if ($rota === '/tenant/theme' && $metodo === 'GET') responder(Banco::ler('tenant'));
 
